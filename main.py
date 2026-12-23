@@ -1,10 +1,10 @@
 import os
 
-# Third reserve: fermented-crunch ring, tangy contrast axis.
+# Challenger 2: fermented-crunch ring, tangy contrast axis vs feta.
 TEXT = (
-    "Sizzle chopped kimchi until its edges caramelize, push it into a "
-    "ring, and crack one egg in the middle: tangy, spicy crunch "
-    "around a runny yolk that cools it."
+    "Sizzle 1/3 cup chopped kimchi 3 minutes until edges caramelize, "
+    "ring it, crack one egg in the middle: tangy spicy crunch around "
+    "a runny yolk that cools it."
 )
 
 
